@@ -1,0 +1,62 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #1e293b;
+  color: white;
+  transition: 0.3s;
+  height: -webkit-fill-available;
+}
+
+.sidebar.close {
+  width: 0;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 15px 20px;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background: #334155;
+}
+
+/* TOOLBAR */
+.toolbar {
+  height: 60px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.menu {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 36px;
+  border-radius: 50%;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  transition: 0.3s;
+}
+
+.content {
+  padding: 20px;
+}
